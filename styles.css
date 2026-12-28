@@ -536,20 +536,10 @@ body.magnum-mode #cursor-cat-gif {
   display: block;
 }
 
-.magnum-repo-link {
-  display: block;
-  width: fit-content;
-  margin: clamp(0.95rem, 2.5vw, 1.35rem) 0 0;
-  padding: 0 2px;
-  font-size: var(--step-0);
-}
-
 .magnum-showcase-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(0.65rem, 1.7vw, 1.1rem);
-  max-width: calc(100% - 4.1rem);
-  margin-inline: auto;
 }
 
 .magnum-gif-card {
@@ -720,14 +710,9 @@ body.magnum-mode #cursor-cat-gif {
   padding: 0.25rem 0.45rem;
 }
 
-.magnum-repo-link + .magnum-back-hint {
-  margin-top: 0.35rem;
-}
-
 @media (max-width: 1080px) {
   .magnum-showcase-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    max-width: calc(100% - 1.9rem);
   }
 
   .magnum-gif-card {
@@ -747,7 +732,6 @@ body.magnum-mode #cursor-cat-gif {
 
   .magnum-showcase-grid {
     grid-template-columns: 1fr;
-    max-width: 100%;
   }
 
   .magnum-showcase {
