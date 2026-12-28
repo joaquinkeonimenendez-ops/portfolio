@@ -885,9 +885,8 @@ function ensureMagnumShowcase() {
   repoLink.target = "_blank";
   repoLink.rel = "noopener noreferrer";
   repoLink.textContent = "github.com/joaquinkeonimenendez-ops/magnum";
-  showcase.appendChild(repoLink);
-
   showcase.appendChild(grid);
+  showcase.appendChild(repoLink);
   primeMagnumVideos(showcase, 2);
 
   const backHint = document.createElement("button");
