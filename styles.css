@@ -536,6 +536,13 @@ body.magnum-mode #cursor-cat-gif {
   display: block;
 }
 
+.magnum-repo-link {
+  display: block;
+  width: fit-content;
+  margin: 0 0 clamp(0.65rem, 1.7vw, 1.1rem);
+  font-size: var(--step-0);
+}
+
 .magnum-showcase-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

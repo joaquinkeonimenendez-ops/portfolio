@@ -879,6 +879,14 @@ function ensureMagnumShowcase() {
     grid.appendChild(card);
   });
 
+  const repoLink = document.createElement("a");
+  repoLink.className = "magnum-repo-link";
+  repoLink.href = "https://github.com/joaquinkeonimenendez-ops/magnum";
+  repoLink.target = "_blank";
+  repoLink.rel = "noopener noreferrer";
+  repoLink.textContent = "github.com/joaquinkeonimenendez-ops/magnum";
+  showcase.appendChild(repoLink);
+
   showcase.appendChild(grid);
   primeMagnumVideos(showcase, 2);
 
